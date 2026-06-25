@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chirag Lamba - Computer Science & Engineering Student at Lovely Professional University. Personal Portfolio Website showcasing software engineering projects, skills, training, and certifications.">
+    <title>Chirag Lamba | Future Software Engineer Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Glow Effects -->
+    <div class="blob-glow-1"></div>
+    <div class="blob-glow-2"></div>
+    <div class="blob-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" id="logo-link">
+                <span class="logo-accent">&lt;</span>Chirag<span class="logo-accent"> /&gt;</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#hero" class="nav-link active" id="nav-hero-link">Home</a>
+                <a href="#about" class="nav-link" id="nav-about-link">About</a>
+                <a href="#projects" class="nav-link" id="nav-projects-link">Projects</a>
+                <a href="#skills" class="nav-link" id="nav-skills-link">Skills</a>
+                <a href="#training" class="nav-link" id="nav-training-link">Training</a>
+                <a href="#certifications" class="nav-link" id="nav-certifications-link">Certifications</a>
+                <a href="#education" class="nav-link" id="nav-education-link">Education</a>
+                <a href="#contact" class="nav-link" id="nav-contact-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://drive.google.com/file/d/1A0okXyNVWbzh0Lm6MiVOcnFeePHuZxzM/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-outline nav-cv-btn" id="nav-cv-download">
+                    <i class="fa-solid fa-file-pdf"></i> Resume
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="hero-greeting">
+                        <span class="monospace-text text-accent">// Hello World, I am</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Chirag Lamba
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Future Software Engineer
+                    </h2>
+                    <p class="hero-description">
+                        Computer Science & Engineering student at Lovely Professional University from Mahendragarh, Haryana. Passionate about algorithms, full-stack development, and machine learning.
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <a href="#contact" class="btn btn-primary" id="hero-contact-btn">
+                            Let's Connect <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://drive.google.com/file/d/1A0okXyNVWbzh0Lm6MiVOcnFeePHuZxzM/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-cv-btn">
+                            Download CV <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <a href="https://github.com/Chiraglamba04" target="_blank" rel="noopener noreferrer" class="social-icon-link" id="hero-github-link" title="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/chiraglamba04" target="_blank" rel="noopener noreferrer" class="social-icon-link" id="hero-linkedin-link" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:chiraglambaindia@gmail.com" class="social-icon-link" id="hero-email-link" title="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:+918168436469" class="social-icon-link" id="hero-phone-link" title="Phone">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-area">
+                    <div class="profile-frame">
+                        <div class="profile-card-glow"></div>
+                        <div class="profile-photo-container">
+                            <img src="assets/profile.jpg" alt="Chirag Lamba Profile" class="profile-img" id="profile-image">
+                        </div>
+                        <div class="profile-tag">
+                            <span class="monospace-text">&lt;code&gt; Developer &lt;/code&gt;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Stats Banner -->
+            <div class="stats-banner">
+                <div class="container stats-container">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="5">0</span>
+                        <span class="stat-label monospace-text">Projects Built</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="7.0">0.0</span>
+                        <span class="stat-label monospace-text">LPU CGPA</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="2">0</span>
+                        <span class="stat-label monospace-text">Certifications</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="100">0</span>
+                        <span class="stat-label monospace-text">DSA Problems+</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section-padding section-alt-bg reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="about-wrapper">
+                    <div class="about-content">
+                        <p class="about-text-lead">
+                            Hi, I'm <strong class="text-gradient">Chirag Lamba</strong>, a Computer Science and Engineering student with a passion for building efficient, scalable, and user-focused software solutions.
+                        </p>
+                        <p class="about-text-para">
+                            I enjoy solving complex problems using Data Structures and Algorithms and continuously expanding my knowledge in software development, cloud computing, and emerging AI technologies.
+                        </p>
+                        <p class="about-text-para">
+                            I have worked on projects involving C++, graph algorithms, and optimization techniques, strengthening my analytical thinking and programming skills. Alongside academics, I have earned certifications in Cloud Computing, Data Structures and Algorithms, and Prompt Engineering, reflecting my commitment to continuous learning.
+                        </p>
+                        <p class="about-text-para">
+                            I'm always eager to explore new technologies, contribute to impactful projects, and collaborate with teams to create innovative solutions. My goal is to grow into a skilled software engineer who develops technology that makes a meaningful difference.
+                        </p>
+                        
+                        <!-- Mini Features Grid -->
+                        <div class="about-features-grid">
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-brain feature-icon"></i>
+                                <span>Algorithmic Problem Solving</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-laptop-code feature-icon"></i>
+                                <span>Full-Stack Development</span>
+                            </div>
+                            <div class="about-feature-item">
+                                <i class="fa-solid fa-graduation-cap feature-icon"></i>
+                                <span>Continuous Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- IDE Mockup for Right Column -->
+                    <div class="about-ide-area">
+                        <div class="ide-card">
+                            <div class="ide-header">
+                                <div class="ide-tab active monospace-text">
+                                    <i class="fa-brands fa-python text-accent"></i> developer_profile.py
+                                </div>
+                                <div class="ide-tab monospace-text">
+                                    <i class="fa-solid fa-code text-muted"></i> config.json
+                                </div>
+                            </div>
+                            <div class="ide-body monospace-text">
+                                <ol class="ide-lines">
+                                    <li><span class="keyword">class</span> <span class="class-name">SoftwareEngineer</span>:</li>
+                                    <li>    <span class="keyword">def</span> <span class="func-name">__init__</span>(<span class="param">self</span>):</li>
+                                    <li>        <span class="param">self</span>.name = <span class="string">"Chirag Lamba"</span></li>
+                                    <li>        <span class="param">self</span>.role = <span class="string">"CSE Student"</span></li>
+                                    <li>        <span class="param">self</span>.college = <span class="string">"LPU"</span></li>
+                                    <li>        <span class="param">self</span>.cgpa = <span class="number">7.0</span></li>
+                                    <li>        <span class="param">self</span>.location = <span class="string">"Mahendragarh, Haryana"</span></li>
+                                    <li></li>
+                                    <li>    <span class="keyword">def</span> <span class="func-name">get_core_strengths</span>(<span class="param">self</span>):</li>
+                                    <li>        <span class="keyword">return</span> [</li>
+                                    <li>            <span class="string">"Data Structures & Algorithms"</span>,</li>
+                                    <li>            <span class="string">"Fullstack Engineering"</span>,</li>
+                                    <li>            <span class="string">"Machine Learning & AI"</span></li>
+                                    <li>        ]</li>
+                                    <li></li>
+                                    <li>    <span class="keyword">def</span> <span class="func-name">is_passionate</span>(<span class="param">self</span>):</li>
+                                    <li>        <span class="keyword">return</span> <span class="keyword">True</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: AI Job Application Tracker -->
+                    <a href="https://github.com/Chiraglamba04/Ai-job-tracker" target="_blank" rel="noopener noreferrer" class="project-card link-card featured-project" id="project-job-tracker">
+                        <div class="project-card-banner">
+                            <i class="fa-solid fa-briefcase project-banner-icon"></i>
+                            <span class="project-tag monospace-text">Full Stack AI</span>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-card-title">AI Job Application Tracker</h3>
+                            <p class="project-card-description">
+                                A comprehensive career tracker featuring a drag-and-drop Kanban board (5 pipeline stages) and an AI resume scanner that parses resumes, highlights missing keywords, and automatically sends cron-scheduled follow-up alerts when applications go stale.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">React 18</span>
+                                <span class="tech-badge">Node.js</span>
+                                <span class="tech-badge">Express</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                                <span class="tech-badge">GPT-4o-mini</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">JWT</span>
+                                <span class="tech-badge">Recharts</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <span class="project-date monospace-text">Recent</span>
+                            <span class="project-link-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Project 2: DevPortfolio Builder -->
+                    <a href="https://github.com/Chiraglamba04/DevPortfolio-Builder" target="_blank" rel="noopener noreferrer" class="project-card link-card" id="project-devportfolio">
+                        <div class="project-card-banner">
+                            <i class="fa-solid fa-code project-banner-icon"></i>
+                            <span class="project-tag monospace-text">Frontend & AI</span>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-card-title">DevPortfolio Builder</h3>
+                            <p class="project-card-description">
+                                A production-style portfolio builder with dynamic drag-and-drop page customization, 3 visual layouts (minimal, dark, card), live preview mode, AI-assisted portfolio content drafts, localStorage sync, and direct one-click static HTML export.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">React</span>
+                                <span class="tech-badge">Vite</span>
+                                <span class="tech-badge">Tailwind CSS</span>
+                                <span class="tech-badge">Claude API</span>
+                                <span class="tech-badge">HTML5/CSS3</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <span class="project-date monospace-text">Recent</span>
+                            <span class="project-link-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Project 3: Route Finder Application -->
+                    <a href="https://github.com/Chiraglamba04/DSA-project-route-finder" target="_blank" rel="noopener noreferrer" class="project-card link-card" id="project-route-finder">
+                        <div class="project-card-banner">
+                            <i class="fa-solid fa-route project-banner-icon"></i>
+                            <span class="project-tag monospace-text">C++ & DSA</span>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-card-title">Route Finder Application</h3>
+                            <p class="project-card-description">
+                                Built an interactive path-optimization system using Dijkstra's algorithm and BFS on network graphs. Managed adjacency lists and priority queues for optimized computation and visualized dynamic route selections.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">C++</span>
+                                <span class="tech-badge">DSA</span>
+                                <span class="tech-badge">Dijkstra's Algo</span>
+                                <span class="tech-badge">BFS</span>
+                                <span class="tech-badge">Priority Queue</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <span class="project-date monospace-text">Apr 2026</span>
+                            <span class="project-link-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Project 4: Fraud Detection Chatbot -->
+                    <a href="https://github.com/Chiraglamba04/Fraud-detection-chatbot" target="_blank" rel="noopener noreferrer" class="project-card link-card" id="project-fraud-detector">
+                        <div class="project-card-banner">
+                            <i class="fa-solid fa-user-shield project-banner-icon"></i>
+                            <span class="project-tag monospace-text">Python & ML</span>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-card-title">Fraud Detection Chatbot</h3>
+                            <p class="project-card-description">
+                                Developed an intelligent chatbot that analyzes conversations using natural language processing (NLP) and machine learning. Detects suspicious patterns in real-time to alert users and suggest instant security measures.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Machine Learning</span>
+                                <span class="tech-badge">NLP</span>
+                                <span class="tech-badge">Scikit-learn</span>
+                                <span class="tech-badge">NLTK</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <span class="project-date monospace-text">Apr 2025</span>
+                            <span class="project-link-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+
+                    <!-- Project 5: Indian Railways Data Analysis -->
+                    <a href="https://github.com/Chiraglamba04/Chirag-" target="_blank" rel="noopener noreferrer" class="project-card link-card" id="project-railways-analysis">
+                        <div class="project-card-banner">
+                            <i class="fa-solid fa-train project-banner-icon"></i>
+                            <span class="project-tag monospace-text">Python & Data</span>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-card-title">Indian Railways Data Analysis</h3>
+                            <p class="project-card-description">
+                                Analyzed a comprehensive dataset of Indian Railways train operations. Cleaned and preprocessed schedules, routing zones, speeds, and train categories using Python to extract travel optimizations and visualize key trends.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span class="tech-badge">Python 3.x</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">Matplotlib</span>
+                                <span class="tech-badge">Seaborn</span>
+                                <span class="tech-badge">Jupyter Notebook</span>
+                                <span class="tech-badge">EDA</span>
+                            </div>
+                        </div>
+                        <div class="project-card-footer">
+                            <span class="project-date monospace-text">Apr 2025</span>
+                            <span class="project-link-btn">GitHub Repo <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding section-alt-bg reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// What I Know</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skills-card" id="skills-languages">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-terminal skills-icon"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">Python</div>
+                            <div class="skill-item">Java</div>
+                            <div class="skill-item">C++</div>
+                            <div class="skill-item">JavaScript (ES6)</div>
+                            <div class="skill-item">SQL</div>
+                            <div class="skill-item">HTML5 / CSS3</div>
+                        </div>
+                    </div>
+
+                    <!-- DSA -->
+                    <div class="skills-card" id="skills-dsa">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-sitemap skills-icon"></i>
+                            <h3>Data Structures & Algos</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">Graphs</div>
+                            <div class="skill-item">Trees (AVL, BST)</div>
+                            <div class="skill-item">BFS & DFS</div>
+                            <div class="skill-item">Dijkstra's Algorithm</div>
+                            <div class="skill-item">Dynamic Programming</div>
+                            <div class="skill-item">Recursion & Backtracking</div>
+                            <div class="skill-item">Greedy Algorithms</div>
+                        </div>
+                    </div>
+
+                    <!-- ML & AI -->
+                    <div class="skills-card" id="skills-ml-ai">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-brain skills-icon"></i>
+                            <h3>Machine Learning & AI</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">Scikit-learn</div>
+                            <div class="skill-item">Natural Language Processing</div>
+                            <div class="skill-item">OpenAI API</div>
+                            <div class="skill-item">Prompt Engineering</div>
+                            <div class="skill-item">Supervised Learning</div>
+                        </div>
+                    </div>
+
+                    <!-- Web & DB -->
+                    <div class="skills-card" id="skills-web-db">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-layer-group skills-icon"></i>
+                            <h3>Web & Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">React.js</div>
+                            <div class="skill-item">Node.js</div>
+                            <div class="skill-item">Express.js</div>
+                            <div class="skill-item">PostgreSQL</div>
+                            <div class="skill-item">MySQL</div>
+                            <div class="skill-item">RESTful APIs</div>
+                        </div>
+                    </div>
+
+                    <!-- Data Analytics -->
+                    <div class="skills-card" id="skills-data">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-chart-line skills-icon"></i>
+                            <h3>Data Analytics</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">Pandas</div>
+                            <div class="skill-item">NumPy</div>
+                            <div class="skill-item">Matplotlib</div>
+                            <div class="skill-item">Seaborn</div>
+                            <div class="skill-item">Power BI</div>
+                            <div class="skill-item">Excel Data Modeling</div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Tech -->
+                    <div class="skills-card" id="skills-tools">
+                        <div class="skills-card-header">
+                            <i class="fa-solid fa-screwdriver-wrench skills-icon"></i>
+                            <h3>Tools & Technologies</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">Git & GitHub</div>
+                            <div class="skill-item">JWT Authentication</div>
+                            <div class="skill-item">Node-Cron & Nodemailer</div>
+                            <div class="skill-item">Exploratory Data Analysis</div>
+                            <div class="skill-item">VS Code</div>
+                            <div class="skill-item">Postman</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Training Section -->
+        <section id="training" class="section-padding reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// Intensive Courses</span>
+                    <h2 class="section-title">Professional Training</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="training-container">
+                    <div class="terminal-mockup">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                            <span class="terminal-title monospace-text">dsa_training_cpp.sh</span>
+                        </div>
+                        <div class="terminal-body monospace-text">
+                            <p class="terminal-line"><span class="terminal-prompt">$</span> cat training_overview.json</p>
+                            <div class="terminal-output">
+                                <span class="keyword">Course:</span> Data Structures & Algorithms (C++)<br>
+                                <span class="keyword">Duration:</span> Mar – Apr 2026<br>
+                                <span class="keyword">Status:</span> Completed [100%]<br>
+                                <span class="keyword">Scope:</span> Practical implementation and algorithmic efficiency analysis.
+                            </div>
+                            
+                            <p class="terminal-line"><span class="terminal-prompt">$</span> ./list_covered_topics.py</p>
+                            <div class="terminal-output topics-grid">
+                                <div class="topic-col">
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Arrays & Vectors</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Linked Lists</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Stacks & Queues</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Trees (Binary, AVL, BST)</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Graphs & Traversals</div>
+                                </div>
+                                <div class="topic-col">
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Hashing & HashMaps</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Two Pointers Technique</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Hashing & Dynamic Progr.</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> Recursion & Backtracking</div>
+                                    <div class="topic-item"><i class="fa-solid fa-chevron-right text-accent"></i> BFS & DFS Optimizations</div>
+                                </div>
+                            </div>
+                            <p class="terminal-line"><span class="terminal-prompt">$</span> <span class="cursor-blink">█</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section-padding section-alt-bg reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="certifications-grid">
+                    <!-- Cert 1: ChatGPT-4 Prompt Engineering -->
+                    <div class="cert-card" id="cert-chatgpt">
+                        <div class="cert-icon-wrapper">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-issuer monospace-text">COURSERA</span>
+                            <h3 class="cert-name">ChatGPT-4 Prompt Engineering</h3>
+                            <p class="cert-date"><i class="fa-regular fa-calendar"></i> October 2025</p>
+                            <p class="cert-desc">Advanced training on prompt optimization, few-shot conditioning, chain-of-thought engineering, and generative AI application workflows.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2: Cloud Computing -->
+                    <div class="cert-card" id="cert-cloud">
+                        <div class="cert-icon-wrapper">
+                            <i class="fa-solid fa-cloud"></i>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-issuer monospace-text">NPTEL</span>
+                            <h3 class="cert-name">Cloud Computing</h3>
+                            <p class="cert-date"><i class="fa-regular fa-calendar"></i> August 2025</p>
+                            <p class="cert-desc">Covered grid/cloud virtualization, serverless computing, cloud architectures, service models (SaaS, PaaS, IaaS), resource scheduling, and security protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section-padding reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// Academic Journey</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Timeline Line -->
+                    <div class="timeline-line"></div>
+                    
+                    <!-- LPU B.Tech -->
+                    <div class="timeline-item" id="edu-lpu">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-card-header">
+                                <span class="timeline-period monospace-text">2023 - Present</span>
+                                <span class="timeline-badge">CGPA 7.0 / 6.8</span>
+                            </div>
+                            <h3>B.Tech - Computer Science & Engineering</h3>
+                            <h4 class="timeline-institution">Lovely Professional University</h4>
+                            <p class="timeline-details">Specializing in programming models, database architectures, and algorithm design. Actively involved in campus engineering circles and coding workshops.</p>
+                        </div>
+                    </div>
+
+                    <!-- 12th -->
+                    <div class="timeline-item" id="edu-12th">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-card-header">
+                                <span class="timeline-period monospace-text">Class XII (2023)</span>
+                                <span class="timeline-badge">84%</span>
+                            </div>
+                            <h3>Higher Secondary Education (Science)</h3>
+                            <h4 class="timeline-institution">RPS Sr. Sec. School</h4>
+                            <p class="timeline-details">Focused on Physics, Chemistry, and Mathematics (PCM), establishing a strong analytical framework and problem-solving mindset.</p>
+                        </div>
+                    </div>
+
+                    <!-- 10th -->
+                    <div class="timeline-item" id="edu-10th">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-card-header">
+                                <span class="timeline-period monospace-text">Class X (2021)</span>
+                                <span class="timeline-badge">90%</span>
+                            </div>
+                            <h3>Secondary School Education</h3>
+                            <h4 class="timeline-institution">RPS Sr. Sec. School</h4>
+                            <p class="timeline-details">Graduated with top-tier academic standing, developing early interests in foundational sciences and mathematical reasoning.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding section-alt-bg reveal-element">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="monospace-text text-accent">// Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                
+                <div class="contact-wrapper">
+                    <!-- Contact Information Column -->
+                    <div class="contact-info-col">
+                        <h3 class="contact-subtitle">Let's discuss your next project!</h3>
+                        <p class="contact-text">
+                            I am open to software engineering internships, technical collaborations, and research discussions. Feel free to reach out via email or phone.
+                        </p>
+                        
+                        <div class="contact-cards-list">
+                            <!-- Card 1: Call -->
+                            <a href="tel:+918168436469" class="contact-info-card" id="contact-card-phone">
+                                <div class="contact-card-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="contact-card-details">
+                                    <span class="contact-card-label monospace-text">CALL ME</span>
+                                    <span class="contact-card-value">+91 8168436469</span>
+                                </div>
+                            </a>
+
+                            <!-- Card 2: Email -->
+                            <a href="mailto:chiraglambaindia@gmail.com" class="contact-info-card" id="contact-card-email">
+                                <div class="contact-card-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="contact-card-details">
+                                    <span class="contact-card-label monospace-text">EMAIL</span>
+                                    <span class="contact-card-value">chiraglambaindia@gmail.com</span>
+                                </div>
+                            </a>
+
+                            <!-- Card 3: Location -->
+                            <div class="contact-info-card" id="contact-card-location">
+                                <div class="contact-card-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="contact-card-details">
+                                    <span class="contact-card-label monospace-text">LOCATION</span>
+                                    <span class="contact-card-value">Mahendragarh, Haryana, India</span>
+                                </div>
+                            </div>
+
+                            <!-- Card 4: LinkedIn -->
+                            <a href="https://www.linkedin.com/in/chiraglamba04" target="_blank" rel="noopener noreferrer" class="contact-info-card" id="contact-card-linkedin">
+                                <div class="contact-card-icon">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                                <div class="contact-card-details">
+                                    <span class="contact-card-label monospace-text">LINKEDIN</span>
+                                    <span class="contact-card-value">linkedin.com/in/chiraglamba04</span>
+                                </div>
+                            </a>
+                        </div>
+
+                        <!-- Big social row in contact -->
+                        <div class="contact-socials-row">
+                            <a href="https://github.com/Chiraglamba04" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="contact-github-btn">
+                                <i class="fa-brands fa-github"></i> GitHub Profile
+                            </a>
+                            <a href="https://www.linkedin.com/in/chiraglamba04" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="contact-linkedin-btn">
+                                <i class="fa-brands fa-linkedin-in"></i> LinkedIn
+                            </a>
+                            <a href="https://drive.google.com/file/d/1A0okXyNVWbzh0Lm6MiVOcnFeePHuZxzM/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="contact-cv-btn">
+                                <i class="fa-solid fa-file-arrow-down"></i> View Resume (CV)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Column -->
+                    <div class="contact-form-col">
+                        <div class="contact-form-glass">
+                            <form id="portfolio-contact-form" autocomplete="off">
+                                <div class="form-row">
+                                    <div class="form-group floating-group">
+                                        <input type="text" id="form-name" required placeholder=" ">
+                                        <label for="form-name">Your Name</label>
+                                    </div>
+                                    <div class="form-group floating-group">
+                                        <input type="email" id="form-email" required placeholder=" ">
+                                        <label for="form-email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="form-group floating-group">
+                                    <input type="text" id="form-subject" required placeholder=" ">
+                                    <label for="form-subject">Subject</label>
+                                </div>
+                                <div class="form-group floating-group">
+                                    <textarea id="form-message" required placeholder=" " rows="5"></textarea>
+                                    <label for="form-message">Message Details</label>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block form-submit-btn" id="form-submit-button">
+                                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                                </button>
+                                <div class="form-status-msg" id="form-status-message"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Chirag Lamba. Built with passion &amp; precision.</p>
+            </div>
+            <div class="footer-center">
+                <a href="#hero" class="footer-logo">&lt;Chirag /&gt;</a>
+            </div>
+            <div class="footer-right">
+                <a href="#hero" class="back-to-top-btn" id="back-to-top" title="Back to Top">
+                    Back to Top <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
